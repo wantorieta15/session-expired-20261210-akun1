@@ -15,7 +15,7 @@ Make Fun bounty entry (Akun 1, handle `walta-exchange`).
 
 > Session expired at 2:47 AM. Your 3-hour form, all 47 fields, is gone. Please log in again and retype it from memory.
 
-119 characters, one line, no trailing newline in `entry.txt`.
+116 characters, one line, no trailing newline in `entry.txt`.
 
 ## Run
 
